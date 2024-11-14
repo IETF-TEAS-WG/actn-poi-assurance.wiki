@@ -4,6 +4,25 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ## Weekly Calls
 
+### IETF 122 Preparation
+
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from November 19, 2024 till March 11, 2025:
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/06vccyfU-utQGH4lx8KxeECmV3U/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=ma61b3048973e18035589bfde16345170)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mf040e4b223722827bc95e48b81351d4f)
+
+Date | Type | Status/Minutes 
+---|---|---
+2024-11-19 | Bi-weekly | Confirmed
+2024-12-03 | Bi-weekly | Planned
+2024-12-17 | Bi-weekly | Planned
+2024-12-31 | Bi-weekly | Planned
+2025-01-14 | Bi-weekly | Planned
+2025-01-28 | Bi-weekly | Planned
+2025-02-11 | Bi-weekly | Planned
+2025-02-25 | Bi-weekly | Planned
+2025-03-11 | Bi-weekly | Planned
+
 ### IETF 121 Preparation
 
 The contributors on this draft has weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from September 10, 2024 till October 22, 2024:
