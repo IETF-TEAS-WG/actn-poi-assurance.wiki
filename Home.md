@@ -14,7 +14,7 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 Date | Type | Status/Minutes 
 ---|---|---
 2024-11-19 | Bi-weekly | [November 19, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-11-19)
-2024-12-03 | Bi-weekly | Confirmed
+2024-12-03 | Bi-weekly | Cancelled
 2024-12-17 | Bi-weekly | Confirmed
 2024-12-31 | Bi-weekly | Planned
 2025-01-14 | Bi-weekly | Planned
@@ -34,8 +34,8 @@ Date | Type | Status | Minutes
 ---|---|---|---
 2024-09-10 | Bi-weekly | Confirmed | [September 10, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-09-10)
 2024-09-24 | Bi-weekly | Cancelled
-2024-10-08 | Bi-weekly | Planned
-2024-10-22 | Bi-weekly | Planned
+2024-10-08 | Bi-weekly | Cancelled
+2024-10-22 | Bi-weekly | Cancelled
 
 ### IETF 120 Preparation
 
