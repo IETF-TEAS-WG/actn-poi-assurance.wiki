@@ -19,7 +19,7 @@ Date | Type | Status/Minutes
 2024-12-31 | Bi-weekly | Cancelled
 2025-01-14 | Bi-weekly | [January 14, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-01-14)
 2025-01-28 | Bi-weekly | [January 28, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-01-28)
-2025-02-11 | Bi-weekly | Confirmed
+2025-02-11 | Bi-weekly | [February 11, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-02-11)
 2025-02-25 | Bi-weekly | Confirmed
 2025-03-11 | Bi-weekly | Planned
 
