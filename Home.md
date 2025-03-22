@@ -4,6 +4,25 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ## Weekly Calls
 
+### IETF 123 Preparation
+
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from March 25, 2025 till July 15, 2025:
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/1AFZkfvksgCRYNx5we1tcX4pCTI/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m0e6a7d4d5445d5fdbaeb9b0bbfbf1f5e)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mb6d5c19bdd9870e34d124425bd28db3b)
+
+Date | Type | Status/Minutes 
+---|---|---
+2025-03-25 | Bi-weekly | To be confirmed
+2025-04-08 | Bi-weekly | Planned
+2025-04-22 | Bi-weekly | Planned
+2025-05-06 | Bi-weekly | Planned
+2025-05-20 | Bi-weekly | Planned
+2025-06-03 | Bi-weekly | Planned
+2025-06-17 | Bi-weekly | Planned
+2025-07-01 | Bi-weekly | Planned
+2025-07-15 | Bi-weekly | Planned
+
 ### IETF 122 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from November 19, 2024 till March 11, 2025:
@@ -21,7 +40,7 @@ Date | Type | Status/Minutes
 2025-01-28 | Bi-weekly | [January 28, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-01-28)
 2025-02-11 | Bi-weekly | [February 11, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-02-11)
 2025-02-25 | Bi-weekly | [February 25, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-02-25)
-2025-03-11 | Bi-weekly | To be confirmed
+2025-03-11 | Bi-weekly | Cancelled
 
 ### IETF 121 Preparation
 
