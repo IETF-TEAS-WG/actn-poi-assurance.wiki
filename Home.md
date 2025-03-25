@@ -13,8 +13,8 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 
 Date | Type | Status/Minutes 
 ---|---|---
-2025-03-25 | Bi-weekly | To be confirmed
-2025-04-08 | Bi-weekly | Planned
+2025-03-25 | Bi-weekly | Cancelled
+2025-04-08 | Bi-weekly | Confirmed
 2025-04-22 | Bi-weekly | Planned
 2025-05-06 | Bi-weekly | Planned
 2025-05-20 | Bi-weekly | Planned
