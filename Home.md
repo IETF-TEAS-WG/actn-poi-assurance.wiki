@@ -15,9 +15,9 @@ Date | Type | Status/Minutes
 ---|---|---
 2025-03-25 | Bi-weekly | Cancelled
 2025-04-08 | Bi-weekly | [April 8, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-04-08)
-2025-04-22 | Bi-weekly | Confirmed
-2025-05-06 | Bi-weekly | Confirmed
-2025-05-20 | Bi-weekly | Planned
+2025-04-22 | Bi-weekly | Cancelled
+2025-05-06 | Bi-weekly | Cancelled
+2025-05-20 | Bi-weekly | To Be Confirmed
 2025-06-03 | Bi-weekly | Planned
 2025-06-17 | Bi-weekly | Planned
 2025-07-01 | Bi-weekly | Planned
