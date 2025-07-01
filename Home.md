@@ -19,9 +19,9 @@ Date | Type | Status/Minutes
 2025-05-06 | Bi-weekly | Cancelled
 2025-05-20 | Bi-weekly | [May 20, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-05-20)
 2025-06-03 | Bi-weekly | Cancelled
-2025-06-17 | Bi-weekly | To Be Confirmed
-2025-07-01 | Bi-weekly | Planned
-2025-07-15 | Bi-weekly | Planned
+2025-06-17 | Bi-weekly | Cancelled
+2025-07-01 | Bi-weekly | Cancelled
+2025-07-15 | Bi-weekly | Confirmed
 
 ### IETF 122 Preparation
 
