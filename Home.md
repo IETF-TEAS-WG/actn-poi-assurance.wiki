@@ -4,6 +4,13 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ## Weekly Calls
 
+### IETF 124 Preparation
+
+Date | Type | Status/Minutes 
+---|---|---
+2025-09-09 | Bi-weekly | To Be Confirmed
+2025-09-23 | Bi-weekly | Planned
+
 ### IETF 123 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from March 25, 2025 till July 15, 2025:
@@ -21,7 +28,7 @@ Date | Type | Status/Minutes
 2025-06-03 | Bi-weekly | Cancelled
 2025-06-17 | Bi-weekly | Cancelled
 2025-07-01 | Bi-weekly | Cancelled
-2025-07-15 | Bi-weekly | Confirmed
+2025-07-15 | Bi-weekly | [July 15, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-07-15)
 
 ### IETF 122 Preparation
 
