@@ -6,10 +6,17 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ### IETF 124 Preparation
 
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from September 9, 2025 till October 21, 2025:
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/bCN8mG11enDjOi94gUiIF0YnSjA/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m871a6a55f1f5429a0e133d1fec976793)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m4c1f5f40fdcc9868cf69c2bf458aae12)
+
 Date | Type | Status/Minutes 
 ---|---|---
 2025-09-09 | Bi-weekly | To Be Confirmed
 2025-09-23 | Bi-weekly | Planned
+2025-10-07 | Bi-weekly | Planned
+2025-10-21 | Bi-weekly | Planned
 
 ### IETF 123 Preparation
 
