@@ -1,6 +1,7 @@
   * [Home](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/Home)
   * IETF 125
     * [December 16, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-12-16)
+    * [January 13, 2026](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2026-01-13)
   * IETF 123
     * [April 8, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-04-08)
     * [May 20, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-05-20)
