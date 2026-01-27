@@ -13,12 +13,12 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 
 Date | Type | Status/Minutes 
 ---|---|---
-2025-12-16 | Bi-weekly | [December 16, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-12-16)
+2025-12-16 | Bi-weekly | [December 16, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-12-16)
 2025-12-30 | Bi-weekly | Cancelled
-2026-01-13 | Bi-weekly | [January 13, 2026](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2026-01-13)
-2026-01-27 | Bi-weekly | To be confirmed
-2026-02-10 | Bi-weekly | To be confirmed
-2026-02-24 | Bi-weekly | To be confirmed
+2026-01-13 | Bi-weekly | [January 13, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-01-13)
+2026-01-27 | Bi-weekly | [January 27, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-01-27)
+2026-02-10 | Bi-weekly | Cancelled
+2026-02-24 | Bi-weekly | Confirmed
 
 ### IETF 123 Preparation
 
@@ -30,14 +30,14 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 Date | Type | Status/Minutes 
 ---|---|---
 2025-03-25 | Bi-weekly | Cancelled
-2025-04-08 | Bi-weekly | [April 8, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-04-08)
+2025-04-08 | Bi-weekly | [April 8, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-04-08)
 2025-04-22 | Bi-weekly | Cancelled
 2025-05-06 | Bi-weekly | Cancelled
-2025-05-20 | Bi-weekly | [May 20, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-05-20)
+2025-05-20 | Bi-weekly | [May 20, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-05-20)
 2025-06-03 | Bi-weekly | Cancelled
 2025-06-17 | Bi-weekly | Cancelled
 2025-07-01 | Bi-weekly | Cancelled
-2025-07-15 | Bi-weekly | [July 15, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-07-15)
+2025-07-15 | Bi-weekly | [July 15, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-07-15)
 
 ### IETF 122 Preparation
 
@@ -48,14 +48,14 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 
 Date | Type | Status/Minutes 
 ---|---|---
-2024-11-19 | Bi-weekly | [November 19, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-11-19)
+2024-11-19 | Bi-weekly | [November 19, 2024](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2024-11-19)
 2024-12-03 | Bi-weekly | Cancelled
-2024-12-17 | Bi-weekly | [December 17, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-12-17)
+2024-12-17 | Bi-weekly | [December 17, 2024](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2024-12-17)
 2024-12-31 | Bi-weekly | Cancelled
-2025-01-14 | Bi-weekly | [January 14, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-01-14)
-2025-01-28 | Bi-weekly | [January 28, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-01-28)
-2025-02-11 | Bi-weekly | [February 11, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-02-11)
-2025-02-25 | Bi-weekly | [February 25, 2025](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2025-02-25)
+2025-01-14 | Bi-weekly | [January 14, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-01-14)
+2025-01-28 | Bi-weekly | [January 28, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-01-28)
+2025-02-11 | Bi-weekly | [February 11, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-02-11)
+2025-02-25 | Bi-weekly | [February 25, 2025](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2025-02-25)
 2025-03-11 | Bi-weekly | Cancelled
 
 ### IETF 121 Preparation
@@ -67,7 +67,7 @@ The contributors on this draft has weekly informal conference calls every two we
 
 Date | Type | Status | Minutes 
 ---|---|---|---
-2024-09-10 | Bi-weekly | Confirmed | [September 10, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-09-10)
+2024-09-10 | Bi-weekly | Confirmed | [September 10, 2024](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2024-09-10)
 2024-09-24 | Bi-weekly | Cancelled
 2024-10-08 | Bi-weekly | Cancelled
 2024-10-22 | Bi-weekly | Cancelled
@@ -76,5 +76,5 @@ Date | Type | Status | Minutes
 
 Date | Type | Status | Minutes 
 ---|---|---|---
-2024-06-04 | Bi-weekly | Confirmed | [June 4, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-06-04)
-2024-06-18 | Bi-weekly | Confirmed | [June 18, 2024](https://github.com/italobusi/draft-poidt-teas-actn-poi-assurance/wiki/minutes-2024-06-18)
+2024-06-04 | Bi-weekly | Confirmed | [June 4, 2024](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2024-06-04)
+2024-06-18 | Bi-weekly | Confirmed | [June 18, 2024](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2024-06-18)
