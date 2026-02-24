@@ -19,7 +19,7 @@ Date | Type | Status/Minutes
 2026-01-27 | Bi-weekly | [January 27, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-01-27)
 2026-02-10 | Bi-weekly | Moved to 2026-02-17
 2026-02-17 | Ad-hoc    | [February 17, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-02-17)
-2026-02-24 | Bi-weekly | Confirmed
+2026-02-24 | Bi-weekly | [February 24, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-02-24)
 
 ### IETF 123 Preparation
 
