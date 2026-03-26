@@ -4,9 +4,29 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ## Weekly Calls
 
+### IETF 126 Preparation
+
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 8:30pm IST (5pm CEST, 11pm CST, 11am NA EST), from March 31, 2026 till July 7, 2026:
+
+- [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/InMQdAQF62CFRPhtyMZQP_9cv1s/)
+- [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=mda1519426e82f2314f3a772fdcf83296)
+- [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=me1b3321feceea45c4478c57bd1ad3224)
+
+Date | Type | Status/Minutes 
+---|---|---
+2026-03-31 | Bi-weekly | Confirmed
+2026-04-14 | Bi-weekly | To be confirmed
+2026-04-28 | Bi-weekly | To be confirmed
+2026-05-12 | Bi-weekly | To be confirmed
+2026-05-26 | Bi-weekly | To be confirmed
+2026-06-09 | Bi-weekly | To be confirmed
+2026-06-23 | Bi-weekly | To be confirmed
+2026-07-07 | Bi-weekly | To be confirmed
+
 ### IETF 125 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from December 16, 2025 till February 24, 2026:
+
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/c1HO4Fg4e8KSpPqiDeSjy8LZi20/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m2fe825fe6911183553b11d0d66799995)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m4ef0530da536b0b7cbbf4de08d9e4fbc)
@@ -24,6 +44,7 @@ Date | Type | Status/Minutes
 ### IETF 123 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from March 25, 2025 till July 15, 2025:
+
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/1AFZkfvksgCRYNx5we1tcX4pCTI/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m0e6a7d4d5445d5fdbaeb9b0bbfbf1f5e)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mb6d5c19bdd9870e34d124425bd28db3b)
@@ -43,6 +64,7 @@ Date | Type | Status/Minutes
 ### IETF 122 Preparation
 
 The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 3:30pm IST (11am CET, 6pm CST, 5am NA EST), from November 19, 2024 till March 11, 2025:
+
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/06vccyfU-utQGH4lx8KxeECmV3U/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=ma61b3048973e18035589bfde16345170)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=mf040e4b223722827bc95e48b81351d4f)
@@ -62,6 +84,7 @@ Date | Type | Status/Minutes
 ### IETF 121 Preparation
 
 The contributors on this draft has weekly informal conference calls every two weeks at 2:30pm IST (11am CEST, 5pm CST, 5am NA EDT), from September 10, 2024 till October 22, 2024:
+
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/fHh7G02RIOAXPHZltCM42VYEJiI/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=m236ff9bfd0fb7f5a55c5cc7e1381585b)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=m8ff60ccd142b8ccf2f56024c58899b39)
