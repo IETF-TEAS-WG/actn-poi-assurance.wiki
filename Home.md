@@ -2,7 +2,7 @@
 
 Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://datatracker.ietf.org/doc/html/draft-poidt-teas-actn-poi-assurance) Internet-Draft
 
-## Weekly Calls
+## Bi-weekly Calls
 
 ### IETF 126 Preparation
 
@@ -14,8 +14,8 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 
 Date | Type | Status/Minutes 
 ---|---|---
-2026-03-31 | Bi-weekly | Confirmed
-2026-04-14 | Bi-weekly | To be confirmed
+2026-03-31 | Bi-weekly | Cancelled
+2026-04-14 | Bi-weekly | Confirmed
 2026-04-28 | Bi-weekly | To be confirmed
 2026-05-12 | Bi-weekly | To be confirmed
 2026-05-26 | Bi-weekly | To be confirmed
