@@ -15,9 +15,9 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 Date | Type | Status/Minutes 
 ---|---|---
 2026-03-31 | Bi-weekly | Cancelled
-2026-04-14 | Bi-weekly | Confirmed
-2026-04-28 | Bi-weekly | To be confirmed
-2026-05-12 | Bi-weekly | To be confirmed
+2026-04-14 | Bi-weekly | [April 14, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-04-14)
+2026-04-28 | Bi-weekly | Cancelled
+2026-05-12 | Bi-weekly | Confirmed
 2026-05-26 | Bi-weekly | To be confirmed
 2026-06-09 | Bi-weekly | To be confirmed
 2026-06-23 | Bi-weekly | To be confirmed
