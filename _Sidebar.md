@@ -1,5 +1,6 @@
   * [Home](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/Home)
   * IETF 127
+    * [September 1, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-01)
   * IETF 126
     * [April 14, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-04-14)
     * [May 12, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-05-12)

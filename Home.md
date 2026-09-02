@@ -12,12 +12,14 @@ The contributors on this draft has planned bi-weekly informal conference calls e
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=md7b51d0eaf76d43f5ad7b661d887732a)
 - [Join Meeting](https://cisco.webex.com/cisco/j.php?MTID=ma12b5fb9466e83afdb5df1f71c2feb3c)
 
+Note: the calls will be confirmed based on the input contributions being available by the EOB of the Friday before the call
+
 Date | Type | Status/Minutes 
 ---|---|---
-2026-09-01 | Bi-weekly | Confirmed
+2026-09-01 | Bi-weekly | [September 1, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-01)
 2026-09-15 | Bi-weekly | To be confirmed
 2026-09-29 | Bi-weekly | To be confirmed
-2026-10-13 | Bi-weekly | To be confirmed
+2026-10-13 | Bi-weekly | Cancelled
 2026-10-27 | Bi-weekly | To be confirmed
 2026-11-10 | Bi-weekly | To be confirmed
 
