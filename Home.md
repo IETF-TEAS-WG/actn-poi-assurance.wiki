@@ -17,7 +17,7 @@ Note: the calls will be confirmed based on the input contributions being availab
 Date | Type | Status/Minutes 
 ---|---|---
 2026-09-01 | Bi-weekly | [September 1, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-01)
-2026-09-15 | Bi-weekly | To be confirmed
+2026-09-15 | Bi-weekly | Cancelled
 2026-09-29 | Bi-weekly | To be confirmed
 2026-10-13 | Bi-weekly | Cancelled
 2026-10-27 | Bi-weekly | To be confirmed
