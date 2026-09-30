@@ -6,7 +6,7 @@ Welcome to the Wiki page for the [draft-poidt-teas-actn-poi-assurance](https://d
 
 ### IETF 127 Preparation
 
-The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 8:30pm IST (5pm CEST, 11pm CST, 11am NA EST), from September 1, 2026 till November 10, 2026:
+The contributors on this draft has planned bi-weekly informal conference calls every two weeks at 8:30pm IST (5pm CEST, 11pm CST, 11am NA EDT), from September 1, 2026 till November 10, 2026:
 
 - [TEAS WG Announcement](https://mailarchive.ietf.org/arch/msg/teas/ljQS5SDN_hEBpFLpsHjV-f_XCwo/)
 - [Add to Calendar](https://cisco.webex.com/cisco/j.php?MTID=md7b51d0eaf76d43f5ad7b661d887732a)
@@ -18,10 +18,10 @@ Date | Type | Status/Minutes
 ---|---|---
 2026-09-01 | Bi-weekly | [September 1, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-01)
 2026-09-15 | Bi-weekly | Cancelled
-2026-09-29 | Bi-weekly | To be confirmed
+2026-09-29 | Bi-weekly | [September 29, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-29)
 2026-10-13 | Bi-weekly | Cancelled
-2026-10-27 | Bi-weekly | To be confirmed
-2026-11-10 | Bi-weekly | To be confirmed
+2026-10-27 | Bi-weekly | To be confirmed ⚠️ $\color{red}{\textsf{Rescheduled at 9:30pm IST (5pm CET, 12am CST (+1), 12pm NA EDT)}}$
+2026-11-10 | Bi-weekly | To be confirmed ⚠️ $\color{red}{\textsf{Rescheduled at 9:30pm IST (5pm CET, 12am CST (+1), 11am NA EST)}}$
 
 ### IETF 126 Preparation
 
