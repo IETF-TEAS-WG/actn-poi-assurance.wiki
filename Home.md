@@ -21,7 +21,7 @@ Date | Type | Status/Minutes
 2026-09-29 | Bi-weekly | [September 29, 2026](https://github.com/IETF-TEAS-WG/actn-poi-assurance/wiki/minutes-2026-09-29)
 2026-10-13 | Bi-weekly | Cancelled
 2026-10-27 | Bi-weekly | Cancelled
-2026-11-10 | Bi-weekly | To be confirmed ⚠️ $\color{red}{\textsf{Rescheduled at 9:30pm IST (5pm CET, 12am CST (+1), 11am NA EST)}}$
+2026-11-10 | Bi-weekly | Cancelled
 
 ### IETF 126 Preparation
 
